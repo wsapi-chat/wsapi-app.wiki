@@ -32,4 +32,3 @@ A Go REST API for WhatsApp built on [whatsmeow](https://github.com/tulir/whatsme
 - [Example config](../config.example.yaml)
 - [Contributing guide](../CONTRIBUTING.md)
 - [License (MIT)](../LICENSE)
-
