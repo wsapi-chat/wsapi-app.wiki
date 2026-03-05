@@ -27,8 +27,8 @@ A Go REST API for WhatsApp built on [whatsmeow](https://github.com/tulir/whatsme
 
 ## Quick Links
 
-- [OpenAPI spec — REST API](https://github.com/wsapi-chat/wsapi-app/blob/main/openapi/wsapi-api.yml)
-- [OpenAPI spec — Events](https://github.com/wsapi-chat/wsapi-app/blob/main/openapi/wsapi-events.yml)
+- [OpenAPI spec — REST API](https://github.com/wsapi-chat/wsapi-app/blob/main/openapi/wsapi-api.yml) [![Swagger UI](https://img.shields.io/badge/Swagger_UI-85EA2D?logo=swagger&logoColor=black)](https://petstore.swagger.io/?url=https://raw.githubusercontent.com/wsapi-chat/wsapi-app/main/openapi/wsapi-api.yml)
+- [OpenAPI spec — Events](https://github.com/wsapi-chat/wsapi-app/blob/main/openapi/wsapi-events.yml) [![Swagger UI](https://img.shields.io/badge/Swagger_UI-85EA2D?logo=swagger&logoColor=black)](https://petstore.swagger.io/?url=https://raw.githubusercontent.com/wsapi-chat/wsapi-app/main/openapi/wsapi-events.yml)
 - [Example config](https://github.com/wsapi-chat/wsapi-app/blob/main/config.example.yaml)
 - [Contributing guide](https://github.com/wsapi-chat/wsapi-app/blob/main/CONTRIBUTING.md)
 - [License (MIT)](https://github.com/wsapi-chat/wsapi-app/blob/main/LICENSE)

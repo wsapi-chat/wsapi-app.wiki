@@ -256,4 +256,4 @@ The publisher is selected based on `WSAPI_PUBLISH_VIA` (or `eventsPublishVia` in
 
 ## Full Event Payload Schemas
 
-See the [events OpenAPI spec](https://github.com/wsapi-chat/wsapi-app/blob/main/openapi/wsapi-events.yml) for complete payload schemas for all event types.
+See the [events OpenAPI spec](https://github.com/wsapi-chat/wsapi-app/blob/main/openapi/wsapi-events.yml) for complete payload schemas for all event types. [![Swagger UI](https://img.shields.io/badge/Swagger_UI-85EA2D?logo=swagger&logoColor=black)](https://petstore.swagger.io/?url=https://raw.githubusercontent.com/wsapi-chat/wsapi-app/main/openapi/wsapi-events.yml)

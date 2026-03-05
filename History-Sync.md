@@ -40,10 +40,10 @@ curl -X PUT http://localhost:8080/admin/instances/my-instance/config \
 ```
 1. Instance created with historySync: true
 2. Device pairs -> WhatsApp sends history sync data
-3. WSAPI intercepts INITIAL_BOOTSTRAP / FULL / RECENT sync events:
+3. WSAPI intercepts sync events:
    a. Upserts chats into ChatStore (always happens, even without historySync)
    b. Projects messages and caches them in wsapi_history_sync_messages table
-4. RECENT sync completes (progress >= 100%)
+4. RECENT sync completes 
    -> WSAPI publishes initial_sync_finished event
 5. Consumer receives initial_sync_finished
    -> Calls POST /session/flush-history
