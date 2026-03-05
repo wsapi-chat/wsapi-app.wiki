@@ -256,4 +256,4 @@ The publisher is selected based on `WSAPI_PUBLISH_VIA` (or `eventsPublishVia` in
 
 ## Full Event Payload Schemas
 
-See the [events OpenAPI spec](../openapi/wsapi-events.yml) for complete payload schemas for all event types.
+See the [events OpenAPI spec](https://github.com/wsapi-chat/wsapi-app/blob/main/openapi/wsapi-events.yml) for complete payload schemas for all event types.

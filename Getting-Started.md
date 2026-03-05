@@ -40,7 +40,7 @@ curl http://localhost:8080/health
 
 ## Quick Start (Single Mode)
 
-Single mode is the default — a single `"default"` instance is used, so there is no need for instance management or an app store. No `X-Instance-Id` header is needed, and the admin API is not available. See [Instance Modes](Instance-Modes.md) for details.
+Single mode is the default — a single `"default"` instance is used, so there is no need for instance management or an app store. No `X-Instance-Id` header is needed, and the admin API is not available. See [Instance Modes](Instance-Modes) for details.
 
 ### 1. Pair your device
 
@@ -115,7 +115,7 @@ curl -X POST http://localhost:8080/messages/text \
 
 ## Next Steps
 
-- [Configure webhooks and event delivery](Event-Delivery.md)
-- [Set up PostgreSQL for production](Database-Setup.md)
-- [Deploy with Docker](Docker-Deployment.md)
-- [Browse all API endpoints](API-Overview.md)
+- [Configure webhooks and event delivery](Event-Delivery)
+- [Set up PostgreSQL for production](Database-Setup)
+- [Deploy with Docker](Docker-Deployment)
+- [Browse all API endpoints](API-Overview)

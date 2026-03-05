@@ -1,6 +1,6 @@
 # API Overview
 
-WSAPI exposes 74 REST API endpoints grouped by domain. Full request/response schemas are documented in the [OpenAPI spec](../openapi/wsapi-api.yml).
+WSAPI exposes 74 REST API endpoints grouped by domain. Full request/response schemas are documented in the [OpenAPI spec](https://github.com/wsapi-chat/wsapi-app/blob/main/openapi/wsapi-api.yml).
 
 ## Health
 

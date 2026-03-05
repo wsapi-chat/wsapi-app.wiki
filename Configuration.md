@@ -158,4 +158,4 @@ WSAPI_WHATSMEOW_DB_DRIVER=postgres
 WSAPI_WHATSMEOW_DB_DSN="postgres://user:pass@localhost:5432/whatsmeow?sslmode=disable"
 ```
 
-See [Database Setup](Database-Setup.md) for more details on database configuration.
+See [Database Setup](Database-Setup) for more details on database configuration.

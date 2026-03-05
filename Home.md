@@ -15,20 +15,20 @@ A Go REST API for WhatsApp built on [whatsmeow](https://github.com/tulir/whatsme
 
 | Page | Description |
 |------|-------------|
-| [Getting Started](Getting-Started.md) | Installation, quick-start walkthrough |
-| [Instance Modes](Instance-Modes.md) | Single vs multi mode |
-| [Configuration](Configuration.md) | Config file, environment variables |
-| [Authentication](Authentication.md) | API key auth for admin and instance endpoints |
-| [API Overview](API-Overview.md) | All 74 endpoints grouped by domain |
-| [Event Delivery](Event-Delivery.md) | Webhooks, Redis Streams, event types, filtering |
-| [Docker Deployment](Docker-Deployment.md) | Docker run, Compose, volumes, production tips |
-| [Database Setup](Database-Setup.md) | SQLite vs PostgreSQL, two-database architecture |
-| [History Sync](History-Sync.md) | Pairing history sync, on-demand retrieval |
+| [Getting Started](Getting-Started) | Installation, quick-start walkthrough |
+| [Instance Modes](Instance-Modes) | Single vs multi mode |
+| [Configuration](Configuration) | Config file, environment variables |
+| [Authentication](Authentication) | API key auth for admin and instance endpoints |
+| [API Overview](API-Overview) | All 74 endpoints grouped by domain |
+| [Event Delivery](Event-Delivery) | Webhooks, Redis Streams, event types, filtering |
+| [Docker Deployment](Docker-Deployment) | Docker run, Compose, volumes, production tips |
+| [Database Setup](Database-Setup) | SQLite vs PostgreSQL, two-database architecture |
+| [History Sync](History-Sync) | Pairing history sync, on-demand retrieval |
 
 ## Quick Links
 
-- [OpenAPI spec — REST API](../openapi/wsapi-api.yml)
-- [OpenAPI spec — Events](../openapi/wsapi-events.yml)
-- [Example config](../config.example.yaml)
-- [Contributing guide](../CONTRIBUTING.md)
-- [License (MIT)](../LICENSE)
+- [OpenAPI spec — REST API](https://github.com/wsapi-chat/wsapi-app/blob/main/openapi/wsapi-api.yml)
+- [OpenAPI spec — Events](https://github.com/wsapi-chat/wsapi-app/blob/main/openapi/wsapi-events.yml)
+- [Example config](https://github.com/wsapi-chat/wsapi-app/blob/main/config.example.yaml)
+- [Contributing guide](https://github.com/wsapi-chat/wsapi-app/blob/main/CONTRIBUTING.md)
+- [License (MIT)](https://github.com/wsapi-chat/wsapi-app/blob/main/LICENSE)

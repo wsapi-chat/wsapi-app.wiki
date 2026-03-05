@@ -100,7 +100,7 @@ docker run -d \
 docker run -d --env-file .env wsapichat/wsapi:latest
 ```
 
-See [Configuration](Configuration.md) for the full list of environment variables.
+See [Configuration](Configuration) for the full list of environment variables.
 
 ## Production Tips
 
@@ -118,7 +118,7 @@ Always set `WSAPI_ADMIN_API_KEY` and `WSAPI_DEFAULT_API_KEY` in production to pr
 
 ### Use PostgreSQL for production
 
-SQLite is great for development, but PostgreSQL is recommended for production deployments with multiple instances. See [Database Setup](Database-Setup.md).
+SQLite is great for development, but PostgreSQL is recommended for production deployments with multiple instances. See [Database Setup](Database-Setup).
 
 ### Use JSON logging
 
